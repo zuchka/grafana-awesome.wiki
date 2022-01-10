@@ -1,6 +1,6 @@
 # grafana-awesome
 
-## an awesome-style list of tools and resources for Grafana
+an awesome-style list of tools and resources for Grafana
 
 ### backing up and searching
 
