@@ -1,5 +1,3 @@
-# IoT, home lab, & maker solutions
-
 ## Arduino
 
 - ### [grafana/prometheus-arduino](https://github.com/grafana/prometheus-arduino)
