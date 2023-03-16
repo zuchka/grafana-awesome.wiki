@@ -10,7 +10,7 @@
 
     - A curated list of awesome Prometheus resources, projects and tools.
 
-- ### The [Robust Perception public Prometheus instance](http://demo.robustperception.io:9090/graph)
+- ### [public Prometheus instance: Robust Perception](http://demo.robustperception.io:9090/graph)
   
     - A useful and publicly accessible Prometheus database.
 
