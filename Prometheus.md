@@ -14,4 +14,10 @@
   
     - A useful and publicly accessible Prometheus database.
 
+## Videos
 
+- ### [How to add a Prometheus data source in Grafana 8.3](https://www.youtube.com/watch?v=PwGtkD0xRzk)
+    - a one-minute quickstart video
+
+- ### [How to build a Prometheus query in Grafana 8.3](https://www.youtube.com/watch?v=5VrjOzIOJPw)
+    - a one-minute quickstart video
